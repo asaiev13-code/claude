@@ -1,5 +1,5 @@
 {
   "name": "limits-band",
-  "owner": { "name": "solder06" },
+  "owner": { "name": "asaiev13-code" },
   "plugins": [{ "name": "limits-band", "source": "./" }]
 }

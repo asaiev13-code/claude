@@ -16,7 +16,7 @@ API key, Bedrock or Vertex, where plan limits do not apply.
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install limits-band --marketplace solder06/limits-band
+/plugin install limits-band --marketplace asaiev13-code/claude
 ```
 
 Answer `y` to add the marketplace, then pick a scope (user scope loads it in every session).
@@ -24,11 +24,11 @@ Answer `y` to add the marketplace, then pick a scope (user scope loads it in eve
 From a shell:
 
 ```
-claude plugin install limits-band --marketplace solder06/limits-band
+claude plugin install limits-band --marketplace asaiev13-code/claude
 ```
 
 In the Claude desktop app: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with
-`solder06/limits-band`, then **Add plugin**.
+`asaiev13-code/claude`, then **Add plugin**.
 
 ## License
 
