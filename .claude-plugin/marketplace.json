@@ -1,0 +1,5 @@
+{
+  "name": "limits-band",
+  "owner": { "name": "solder06" },
+  "plugins": [{ "name": "limits-band", "source": "./" }]
+}
